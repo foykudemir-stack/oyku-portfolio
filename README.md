@@ -2,7 +2,7 @@
 
 A personal Computer Science portfolio website built with **HTML, CSS and JavaScript**.
 
-🔗 **Live site:** https://USERNAME.github.io/oyku-portfolio/
+🔗 **Live site:** https://foykudemir-stack.github.io/oyku-portfolio/
 
 ## Contents
 - **About** — short introduction
